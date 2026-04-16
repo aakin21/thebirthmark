@@ -1,0 +1,5 @@
+node_modules/
+dist/
+PROGRESS.md
+*.local
+.DS_Store
